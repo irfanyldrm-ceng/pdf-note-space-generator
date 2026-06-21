@@ -163,6 +163,6 @@ Mobil uygulama
 Mobil ve tablet uyumlu arayüz
 Dosya boyutu optimizasyon seçenekleri
 PDF sayfa numarası ekleme
-Lisans
 
+Lisans:
 Bu proje eğitim ve kişisel kullanım amacıyla geliştirilmiştir.
